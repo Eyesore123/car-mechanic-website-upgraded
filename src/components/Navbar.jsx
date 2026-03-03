@@ -30,7 +30,7 @@ export default function Navbar() {
               <Link to="/"><button className={NavbarStyles.navbutton}>{t('navbar.nav1')}</button></Link>
               <Link to="/contact"><button className={NavbarStyles.navbutton}>{t('navbar.nav2')}</button></Link>
               <Link to="/galleria"><button className={NavbarStyles.navbutton}>{t('navbar.nav3')}</button></Link>
-              <Link to="/products"><button className={NavbarStyles.navbutton}>{t('navbar.nav4')}</button></Link>
+              {/* <Link to="/products"><button className={NavbarStyles.navbutton}>{t('navbar.nav4')}</button></Link> */}
               <Link to="/info"><button className={NavbarStyles.navbutton}>{t('navbar.nav5')}</button></Link>
               </div>
             </div>

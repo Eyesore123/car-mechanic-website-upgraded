@@ -24,7 +24,8 @@ export default function GalleryImages() {
         { id: 15, src: '/images/img12.jpg', alt:'12' },
         { id: 16, src: '/images/img13.jpg', alt:'13' },
         { id: 17, src: '/images/img14.jpg', alt:'14' },
-        { id: 18, src: '/images/img4.jpg', alt:'15' }
+        { id: 18, src: '/images/pnpcar5.png', alt:'15' },
+        { id: 19, src: '/images/img4.jpg', alt:'15' }
       ];
 
       const handlePictureClick = (picture) => {
